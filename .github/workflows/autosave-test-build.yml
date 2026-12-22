@@ -16,7 +16,6 @@ jobs:
       CRAFT_FONTS_DIR: ${{ github.workspace }}/craft-fonts
       CRAFT_FONTS_REQUIRED: "1"
       CARGO_TARGET_DIR: ${{ github.workspace }}/target
-      FIGCRAFT_WASM_MAX_BYTES: "52428800"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
