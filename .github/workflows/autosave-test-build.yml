@@ -80,7 +80,7 @@ jobs:
           - Reload the page: the rectangle is still there.
           - Design B: it is empty. Draw something else; A and B stay separate.
           - Draw, wait for "Saved", close the tab and reopen it: the change is there.
-          - Plain app: home screen as before, no badge, no saved document.
+          - Plain app: an Untitled document as before, no badge, nothing saved as a document.
 
           Clear the data
           - Close the design tabs, then on the start page press F12, open the Console and run:
